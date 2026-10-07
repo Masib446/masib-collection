@@ -3,18 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Masib Collection</title>
-  <meta name="description" content="Get in touch with Masib Collection for bespoke designs, orders, or private fittings at our Kano or Kaduna ateliers.">
-  <link rel="canonical" href="https://masibcollection.netlify.app/contact.html">
+  <title>Contact Concierge | Luxury Footwear</title>
+  <meta name="description" content="Get in touch with Luxury Footwear for bespoke designs, orders, or private fittings at our Kano or Kaduna ateliers.">
+  <link rel="canonical" href="https://luxuryfootwears.netlify.app/contact.html">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/jpeg" href="logo2.jpg">
+  <link rel="apple-touch-icon" href="logo2.jpg">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Contact | Masib Collection">
-  <meta property="og:description" content="Reach out for bespoke luxury footwear inquiries.">
-  <meta property="og:image" content="https://masibcollection.netlify.app/logo3.jpg">
-  <meta property="og:url" content="https://masibcollection.netlify.app/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Concierge | Luxury Footwear">
+  <meta property="og:description" content="Reach out for bespoke luxury footwear inquiries and private atelier appointments.">
+  <meta property="og:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
+  <meta property="og:url" content="https://luxuryfootwears.netlify.app/contact.html">
 
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://luxuryfootwears.netlify.app/contact.html">
+  <meta name="twitter:title" content="Contact Concierge | Luxury Footwear">
+  <meta name="twitter:description" content="Reach out for bespoke luxury footwear inquiries.">
+  <meta name="twitter:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
 
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#c29664">
@@ -25,8 +34,9 @@
 <body class="bdy">
   <!-- HEADER SECTION -->
   <header id="home" class="top-header" role="banner">
-    <a href="index.html" class="logo" aria-label="Masib Collection home">
-      <img src="logo3.jpg" alt="MASIB-COLLECTION LOGO" class="mcl logo-circle">
+    <a href="index.html" class="logo" aria-label="Luxury Footwear home">
+      <img src="logo2.jpg" alt="Luxury Footwear logo" class="mcl logo-circle">
+      <span class="brand-lockup" aria-hidden="true"><strong>LUXURY</strong><small>FOOTWEAR</small></span>
     </a>
 
     <!-- Premium Luxury Icons Middle -->
@@ -37,22 +47,22 @@
     </div>
 
     <nav class="main-nav" role="navigation" aria-label="Main navigation">
-      <button class="hamburger" type="button" aria-expanded="false">
+      <button class="hamburger" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
-      <ul class="nav-links">
-        <li><a href="home.html">HOME</a></li>
+      <ul id="primary-navigation" class="nav-links">
+        <li><a href="index.html">HOME</a></li>
         <li><a href="products.html">COLLECTION</a></li>
         <li><a href="craftmanship.html">CRAFTMANSHIP</a></li>
         <li><a href="about.html">ABOUT</a></li>
-        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="contact.html" class="active">CONTACT</a></li>
       </ul>
     </nav>
   </header>
 
-    <main class="artisanal-texture">
+  <main class="artisanal-texture">
     <!-- Luxury Design Badges -->
     <section class="section-container" style="padding-top: var(--space-12); padding-bottom: 0;">
       <div class="hero-badges">
@@ -84,27 +94,27 @@
             <i class="fas fa-phone-alt"></i>
             <div>
               <h4>Direct Line</h4>
-              <p>+234 913 021 6263</p>
+              <p><a href="tel:+2349130216263" style="color: inherit; text-decoration: none;">+234 913 021 6263</a></p>
             </div>
           </div>
           <div class="contact-item">
             <i class="fas fa-envelope"></i>
             <div>
               <h4>Email Inquiry</h4>
-              <p>masibcollection@gmail.com</p>
+              <p><a href="mailto:luxuryfootwear@gmail.com" style="color: inherit; text-decoration: none;">luxuryfootwear@gmail.com</a></p>
             </div>
           </div>
         </div>
 
         <div class="contact-socials">
-          <a href="https://instagram.com/your-username" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.tiktok.com/@your-username" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
           <a href="https://wa.me/2349130216263" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
       </div>
 
       <div class="contact-form glass-card fade-in-right">
-        <form id="premium-contact-form" action="mailto:info@masibcollection.com" method="post" enctype="text/plain" style="display: grid; gap: 1.5rem;">
+        <form id="premium-contact-form" name="contact" method="POST" action="/contact.html?submitted=true" data-netlify="true" netlify-honeypot="bot-field" style="display: grid; gap: 1.5rem;">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave this field empty: <input name="bot-field"></label></p>
             <div class="form-group">
               <label for="name">Full Name</label>
               <input id="name" type="text" name="name" placeholder="E.g. Masroor Ibrahim" required>
@@ -115,16 +125,16 @@
             </div>
             <div class="form-group">
               <label for="message">Your Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell us about your bespoke needs..."></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your bespoke needs..." required></textarea>
             </div>
             <button type="submit" class="btn">Send Message</button>
-            <p class="form-fallback">If your email client does not open, please contact us directly at <a href="mailto:masibcollection@gmail.com">masibcollection@gmail.com</a>.</p>
+            <p class="form-fallback">Prefer email? Contact us at <a href="mailto:luxuryfootwear@gmail.com">luxuryfootwear@gmail.com</a>.</p>
         </form>
         <!-- Success Animation Overlay -->
         <div id="form-success" class="success-overlay" style="display: none;">
           <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-          <h3>Message Sent</h3>
-          <p>Thank you for choosing Masib Collection. We will contact you shortly.</p>
+          <h3 tabindex="-1">Message Received</h3>
+          <p>Thank you for contacting Luxury Footwear. We will be in touch shortly.</p>
         </div>
       </div>
     </div>
@@ -137,12 +147,12 @@
       <div class="glass-card" style="padding: var(--space-6);">
         <h3 style="color: var(--primary);">Kano Heritage Atelier</h3>
         <p>Our flagship workshop located in the historic heart of Kano. Join us for private fittings and bespoke design consultations.</p>
-        <p style="font-size: 0.8rem; color: var(--text-muted);"><i class="far fa-clock"></i> Mon - Sat: 9am - 6pm</p>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;"><i class="far fa-clock"></i> Mon - Sat: 9am - 6pm</p>
       </div>
       <div class="glass-card" style="padding: var(--space-6);">
         <h3 style="color: var(--primary);">Kaduna Design Studio</h3>
         <p>An exclusive showroom and gallery space dedicated to our northern clientele. Available for viewings and measurements by private booking.</p>
-        <p style="font-size: 0.8rem; color: var(--text-muted);"><i class="far fa-clock"></i> By Appointment Only</p>
+        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;"><i class="far fa-clock"></i> By Appointment Only</p>
       </div>
     </div>
   </section>
@@ -152,14 +162,20 @@
 <footer>
   <div class="footer-content">
     <div class="footer-column">
-      <h3>Masib Collection</h3>
+      <div class="footer-brand">
+        <img src="logo2.jpg" alt="Luxury Footwear" class="footer-logo">
+        <div>
+          <h3>Luxury Footwear</h3>
+          <span class="footer-tagline">Artisanal Atelier &bull; Kano, Nigeria</span>
+        </div>
+      </div>
       <p>Handcrafted luxury footwear that combines timeless elegance with uncompromising comfort and quality.</p>
     </div>
 
     <div class="footer-column">
       <h3>Collections</h3>
       <ul>
-        <li><a href="products.html">Masib Luxe Slides</a></li>
+        <li><a href="products.html">Luxe Artisanal Slides</a></li>
         <li><a href="products.html">GG Heritage Slippers</a></li>
         <li><a href="products.html">Royal Strides</a></li>
         <li><a href="products.html">GreenGold Comfort</a></li>
@@ -171,30 +187,31 @@
       <h3>Customer Service</h3>
       <ul>
         <li><a href="contact.html">Contact Us</a></li>
-        <li><a href="#">Shipping Information</a></li>
-        <li><a href="#">Returns &amp; Exchanges</a></li>
-        <li><a href="#">Size Guide</a></li>
+        <li><a href="contact.html">Shipping Information</a></li>
+        <li><a href="contact.html">Returns &amp; Exchanges</a></li>
+        <li><a href="contact.html">Size Guide</a></li>
       </ul>
     </div>
 
     <div class="footer-column">
-      <h3>Contact</h3>
+      <h3>Reach Us</h3>
       <div class="social-media">
-        <a href="https://tiktok.com/@your-username" class="social-box" target="_blank"><i class="fab fa-tiktok"></i></a>
-        <a href="https://instagram.com/your-username" class="social-box" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://wa.me/2349130216263" class="social-box" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@your-username" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/your-username/" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/2349130216263" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       </div>
-      <h3 style="margin-top: 1.5rem;">Reach Us</h3>
-      <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+2349130216263">+234 913 021 6263</a></p>
-      <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:masibcollection@gmail.com">masibcollection@gmail.com</a></p>
+      <p style="margin-top: 1rem;"><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+2349130216263">+234 913 021 6263</a></p>
+      <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:luxuryfootwear@gmail.com">luxuryfootwear@gmail.com</a></p>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="copyright">
-      <p>&copy; 2025 Masib Collection. All rights reserved. Handcrafted with passion in Nigeria.</p>
+      <p>&copy; 2026 Luxury Footwear. All rights reserved. Handcrafted with passion in Nigeria.</p>
     </div>
   </div>
 </footer>
+
+<div id="modal-root"></div>
 
 <!-- WhatsApp Floating Button -->
 <a href="https://wa.me/2349130216263" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">

@@ -3,7 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Masib Collection | Artisanal Handmade Shoes</title>
+  <title>Our Story &amp; Heritage | Luxury Footwear</title>
+  <meta name="description" content="Discover the story and heritage behind Luxury Footwear. Handcrafted artisanal luxury footwear combining centuries of Kano leather traditions with contemporary elegance.">
+  <link rel="canonical" href="https://luxuryfootwears.netlify.app/about.html">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/jpeg" href="logo2.jpg">
+  <link rel="apple-touch-icon" href="logo2.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Our Story &amp; Heritage | Luxury Footwear">
+  <meta property="og:description" content="Handcrafted luxury footwear that combines West African heritage with modern elegance.">
+  <meta property="og:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
+  <meta property="og:url" content="https://luxuryfootwears.netlify.app/about.html">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://luxuryfootwears.netlify.app/about.html">
+  <meta name="twitter:title" content="Our Story &amp; Heritage | Luxury Footwear">
+  <meta name="twitter:description" content="From sketch to sole, every Luxury Footwear creation carries a story of dedication, detail, and purpose.">
+  <meta name="twitter:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#c29664">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="main.js" defer></script>
@@ -11,8 +34,9 @@
 <body class="bdy">
   <!-- HEADER SECTION -->
   <header id="home" class="top-header" role="banner">
-    <a href="index.html" class="logo" aria-label="Masib Collection home">
-      <img src="logo3.jpg" alt="MASIB-COLLECTION LOGO" class="mcl logo-circle">
+    <a href="index.html" class="logo" aria-label="Luxury Footwear home">
+      <img src="logo2.jpg" alt="Luxury Footwear logo" class="mcl logo-circle">
+      <span class="brand-lockup" aria-hidden="true"><strong>LUXURY</strong><small>FOOTWEAR</small></span>
     </a>
 
     <!-- Premium Luxury Icons Middle -->
@@ -22,17 +46,17 @@
       <a href="products.html" aria-label="Shopping Bag"><i class="fas fa-shopping-bag"></i></a>
     </div>
 
-    <nav class="main-nav" role="navigation">
-      <button class="hamburger" type="button" aria-expanded="false">
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <button class="hamburger" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
-      <ul class="nav-links">
-        <li><a href="home.html">HOME</a></li>
+      <ul id="primary-navigation" class="nav-links">
+        <li><a href="index.html">HOME</a></li>
         <li><a href="products.html">COLLECTION</a></li>
         <li><a href="craftmanship.html">CRAFTMANSHIP</a></li>
-        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="about.html" class="active">ABOUT</a></li>
         <li><a href="contact.html">CONTACT</a></li>
       </ul>
     </nav>
@@ -58,12 +82,12 @@
 
   <div class="split-content">
     <div class="split-image reveal-image">
-      <img src="zara.jpg" alt="Masib craftsmanship" style="border-radius: var(--radius-lg);">
+      <img src="zara.jpg" alt="Luxury Footwear craftsmanship" style="border-radius: var(--radius-lg);">
     </div>
     <div class="split-text text-box">
       <h2 class="reveal-title" style="font-size: 3rem; margin-bottom: 2rem;">OUR STORY</h2>
-      <p class="reveal-text"><strong>MASIB Collection</strong> was founded with a passion for artistry, precision, and individuality. Each piece is more than footwear — it’s a form of expression.</p>
-      <p class="reveal-text">We combine traditional craftsmanship with innovative design, creating timeless shoes that deliver elegance, comfort, and durability in every step. Our skilled artisans work with premium materials, shaping each pair to perfection. From sketch to sole, every MASIB creation carries a story of dedication, detail, and purpose.</p>
+      <p class="reveal-text"><strong>Luxury Footwear</strong> was founded with a passion for artistry, precision, and individuality. Each piece is more than footwear &mdash; it’s a form of expression.</p>
+      <p class="reveal-text">We combine traditional craftsmanship with innovative design, creating timeless shoes that deliver elegance, comfort, and durability in every step. Our skilled artisans work with premium materials, shaping each pair to perfection. From sketch to sole, every Luxury Footwear creation carries a story of dedication, detail, and purpose.</p>
       <div style="margin-top: 2rem;">
         <a href="craftmanship.html" class="btn">Learn about the craft</a>
       </div>
@@ -74,7 +98,7 @@
 <!-- ===== PHILOSOPHY GRID SECTION ===== -->
 <section class="section-container artisanal-texture" style="background: var(--bg-surface); border-radius: var(--radius-lg); margin-top: var(--space-8);">
   <div class="text-box" style="max-width: 800px; margin-bottom: 5rem;">
-    <h2 class="section-title">The Masib Philosophy</h2>
+    <h2 class="section-title">The Luxury Footwear Philosophy</h2>
     <p class="section-subtitle">Defining the soul of artisanal luxury through four fundamental pillars of our house.</p>
   </div>
 
@@ -105,25 +129,26 @@
   </div>
 </section>
 
-<!-- ===== MEET THE FOUNDER SECTION ===== -->
+<!-- ===== MEET THE FOUNDER SECTION (FIX BROKEN IMAGE WITH LOGO 1) ===== -->
 <section class="section-container artisanal-texture" style="margin-top: var(--space-8);">
   <div class="text-box" style="max-width: 800px; margin-bottom: 5rem;">
     <h2 class="section-title">Meet the Founder</h2>
-    <p class="section-subtitle">The vision and passion behind Masib Collection.</p>
+    <p class="section-subtitle">The vision and passion behind Luxury Footwear.</p>
   </div>
 
-  <div class="split-content">
-    <div class="split-image fade-in-left" style="width: 240px; height: 240px; margin: 0 auto; border-radius: 50%; overflow: hidden; border: 4px solid white; box-shadow: var(--shadow-lg);">
-      <img src="logo3.jpg" alt="Masroor Ibrahim" style="object-fit: cover; width: 100%; height: 100%;">
+  <div class="split-content" style="align-items: center;">
+    <div class="split-image fade-in-left" style="width: min(320px, 90vw); aspect-ratio: 1; margin: 0 auto; border-radius: var(--radius-lg); overflow: hidden; border: 3px solid rgba(194, 150, 100, 0.4); box-shadow: var(--shadow-lg); background: white;">
+      <img src="logo1.jpg" alt="Masroor Ibrahim - Founder of Luxury Footwear" style="object-fit: cover; width: 100%; height: 100%;">
     </div>
-    <div class="split-text text-box fade-in-right">
+    <div class="split-text text-box fade-in-right" style="text-align: left;">
       <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Masroor Ibrahim</h3> 
-      <p>Masroor Ibrahim is the visionary founder and master shoemaker behind Masib Collection. With a deep-rooted passion for traditional craftsmanship and an eye for modern aesthetics, he established the brand in 2021. His dedication to quality, ethical sourcing, and empowering local artisans drives the philosophy of every Masib creation.</p>
+      <p>Masroor Ibrahim is the visionary founder and master shoemaker behind Luxury Footwear. With a deep-rooted passion for traditional craftsmanship and an eye for modern aesthetics, he established the brand in 2021. His dedication to quality, ethical sourcing, and empowering local artisans drives the philosophy of every Luxury Footwear creation.</p>
       <p style="margin-top: 1rem; color: var(--text-muted); font-style: italic;">
-        — Founder & Master Shoemaker
+        &mdash; Founder &amp; Master Shoemaker
       </p>
-      <div style="margin-top: 2rem;">
+      <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
         <a href="contact.html" class="btn">Inquire About Bespoke Designs</a>
+        <a href="products.html" class="btn-secondary" style="border-radius: var(--radius-full);">View Catalogue</a>
       </div>
     </div>
   </div>
@@ -134,14 +159,20 @@
 <footer>
   <div class="footer-content">
     <div class="footer-column">
-      <h3>Masib Collection</h3>
+      <div class="footer-brand">
+        <img src="logo2.jpg" alt="Luxury Footwear" class="footer-logo">
+        <div>
+          <h3>Luxury Footwear</h3>
+          <span class="footer-tagline">Artisanal Atelier &bull; Kano, Nigeria</span>
+        </div>
+      </div>
       <p>Handcrafted luxury footwear that combines timeless elegance with uncompromising comfort and quality.</p>
     </div>
 
     <div class="footer-column">
       <h3>Collections</h3>
       <ul>
-        <li><a href="products.html">Masib Luxe Slides</a></li>
+        <li><a href="products.html">Luxe Artisanal Slides</a></li>
         <li><a href="products.html">GG Heritage Slippers</a></li>
         <li><a href="products.html">Royal Strides</a></li>
         <li><a href="products.html">GreenGold Comfort</a></li>
@@ -162,21 +193,23 @@
     <div class="footer-column">
       <h3>Connect</h3>
       <div class="social-media">
-        <a href="https://tiktok.com/@your-username" class="social-box" target="_blank"><i class="fab fa-tiktok"></i></a>
-        <a href="https://instagram.com/your-username" class="social-box" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://wa.me/2349130216263" class="social-box" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@your-username" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/your-username/" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/2349130216263" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       </div>
       <h3 style="margin-top: 1.5rem;">Reach Us</h3>
       <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+2349130216263">+234 913 021 6263</a></p>
-      <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:masibcollection@gmail.com">masibcollection@gmail.com</a></p>
+      <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:luxuryfootwear@gmail.com">luxuryfootwear@gmail.com</a></p>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="copyright">
-      <p>&copy; 2025 Masib Collection. All rights reserved. Handcrafted with passion in Nigeria.</p>
+      <p>&copy; 2026 Luxury Footwear. All rights reserved. Handcrafted with passion in Nigeria.</p>
     </div>
   </div>
 </footer>
+
+<div id="modal-root"></div>
 
 <!-- WhatsApp Floating Button -->
 <a href="https://wa.me/2349130216263" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">

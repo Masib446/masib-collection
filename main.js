@@ -203,7 +203,12 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Product Modal Logic
-  const modalRoot = document.getElementById('modal-root');
+  let modalRoot = document.getElementById('modal-root');
+  if (!modalRoot) {
+    modalRoot = document.createElement('div');
+    modalRoot.id = 'modal-root';
+    document.body.appendChild(modalRoot);
+  }
   const infoButtons = document.querySelectorAll('.info-trigger');
 
   infoButtons.forEach(button => {
@@ -224,7 +229,7 @@ document.addEventListener('DOMContentLoaded', function() {
               ${care ? `<p style="margin-top: 1rem;"><strong>Care:</strong><br>${care}</p>` : ''}
               
               <div style="margin-top: 2rem; display: flex; gap: 1rem;">
-                <a href="https://wa.me/2349130216263?text=I'm interested in the ${title}" class="btn" style="flex: 1;">Order via WhatsApp</a>
+                <a href="https://wa.me/2349130216263?text=I'm%20interested%20in%20the%20${encodeURIComponent(title || 'Luxury Footwear')}" class="btn" style="flex: 1;" target="_blank" rel="noopener noreferrer">Order via WhatsApp</a>
               </div>
             </div>
           </div>
@@ -248,18 +253,16 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // Contact Form Success Animation
+  // Show confirmation only after Netlify redirects back from a successful submission.
   const contactForm = document.getElementById('premium-contact-form');
   const successOverlay = document.getElementById('form-success');
 
   if (contactForm && successOverlay) {
-    contactForm.addEventListener('submit', function() {
-      // Note: mailto: doesn't truly "submit" to a server, 
-      // but we show the animation to the user.
-      setTimeout(() => {
-        contactForm.style.opacity = '0.1';
-        successOverlay.style.display = 'flex';
-      }, 500);
-    });
+    const submissionSucceeded = new URLSearchParams(window.location.search).get('submitted') === 'true';
+    if (submissionSucceeded) {
+      contactForm.style.display = 'none';
+      successOverlay.style.display = 'flex';
+      successOverlay.querySelector('h3')?.focus();
+    }
   }
 });

@@ -3,30 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Collection | Masib Collection Artisanal Shoes</title>
-  <meta name="description" content="Browse our signature collection of handmade slides and slippers. Each pair features premium materials and ergonomic design.">
-  <link rel="canonical" href="https://masibcollection.netlify.app/products.html">
+  <title>Our Collection | Luxury Footwear Artisanal Shoes</title>
+  <meta name="description" content="Browse our signature collection of handcrafted luxury slides and slippers. Each pair features premium Nigerian leather, ergonomic lasts, and bespoke artisanal stitching.">
+  <link rel="canonical" href="https://luxuryfootwears.netlify.app/products.html">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/jpeg" href="logo2.jpg">
+  <link rel="apple-touch-icon" href="logo2.jpg">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Our Collection | Masib Collection">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Our Collection | Luxury Footwear">
   <meta property="og:description" content="Step into comfort and style with our artisanal handmade footwear.">
-  <meta property="og:image" content="https://masibcollection.netlify.app/hfc.jpg">
-  <meta property="og:url" content="https://masibcollection.netlify.app/products.html">
+  <meta property="og:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
+  <meta property="og:url" content="https://luxuryfootwears.netlify.app/products.html">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://luxuryfootwears.netlify.app/products.html">
+  <meta name="twitter:title" content="Our Collection | Luxury Footwear">
+  <meta name="twitter:description" content="Step into comfort and style with our artisanal handmade footwear.">
+  <meta name="twitter:image" content="https://luxuryfootwears.netlify.app/logo1.jpg">
 
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#c29664">
- <link rel="stylesheet" href="style.css">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="main.js" defer></script>
 </head>
 <body class="bdy">
   <!-- HEADER SECTION -->
   <header id="home" class="top-header" role="banner">
-    <a href="index.html" class="logo" aria-label="Masib Collection home">
-      <img src="logo3.jpg" alt="MASIB-COLLECTION LOGO" class="mcl logo-circle">
+    <a href="index.html" class="logo" aria-label="Luxury Footwear home">
+      <img src="logo2.jpg" alt="Luxury Footwear logo" class="mcl logo-circle">
+      <span class="brand-lockup" aria-hidden="true"><strong>LUXURY</strong><small>FOOTWEAR</small></span>
     </a>
 
     <!-- Premium Luxury Icons Middle -->
@@ -36,15 +46,15 @@
       <a href="products.html" aria-label="Shopping Bag"><i class="fas fa-shopping-bag"></i></a>
     </div>
 
-    <nav class="main-nav" role="navigation">
-      <button class="hamburger" type="button" aria-expanded="false">
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <button class="hamburger" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
-      <ul class="nav-links">
-        <li><a href="home.html">HOME</a></li>
-        <li><a href="products.html">COLLECTION</a></li>
+      <ul id="primary-navigation" class="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="products.html" class="active">COLLECTION</a></li>
         <li><a href="craftmanship.html">CRAFTMANSHIP</a></li>
         <li><a href="about.html">ABOUT</a></li>
         <li><a href="contact.html">CONTACT</a></li>
@@ -158,9 +168,9 @@
         data-care="Keep away from moisture; use a suede brush to revive the nap.">View Details</button>
     </div>
 
-  <div class="product-card" data-category="slippers" data-price-val="12000">
+    <div class="product-card" data-category="slippers" data-price-val="12000">
       <div class="product-image-wrapper">
-        <img src="lfs.jpg" alt="golden palm">
+        <img src="lfs.jpg" alt="golden palm" loading="lazy">
         <div class="product-info-overlay">
           <h4>Gilded Detail</h4>
           <p>Hand-painted gold leaf accents on reinforced cowhide.</p>
@@ -175,9 +185,9 @@
         data-care="Wipe clean with a damp cloth.">View Details</button>
     </div>
 
-  <div class="product-card" data-category="slippers" data-price-val="12000">
+    <div class="product-card" data-category="slippers" data-price-val="12000">
       <div class="product-image-wrapper">
-        <img src="lfs2.jpg" alt="velvet palm">
+        <img src="lfs2.jpg" alt="velvet palm" loading="lazy">
         <div class="product-info-overlay">
           <h4>Supple Texture</h4>
           <p>Ultra-soft velvet lining for a seamless, irritation-free fit.</p>
@@ -192,9 +202,9 @@
         data-care="Hand wash gently; air dry away from direct heat.">View Details</button>
     </div>
 
-  <div class="product-card" data-category="slippers" data-price-val="50000">
+    <div class="product-card" data-category="slippers" data-price-val="50000">
       <div class="product-image-wrapper">
-        <img src="uns.jpg" alt="Coral Step">
+        <img src="uns.jpg" alt="Coral Step" loading="lazy">
         <div class="product-info-overlay">
           <h4>Organic Dye</h4>
           <p>Vegetable-tanned leather dyed with sustainable coral pigments.</p>
@@ -209,9 +219,9 @@
         data-care="Spot clean straps with mild soap and water.">View Details</button>
     </div>
 
-  <div class="product-card" data-category="limited" data-price-val="25000">
+    <div class="product-card" data-category="limited" data-price-val="25000">
       <div class="product-image-wrapper">
-        <img src="zara.jpg" alt="cedar hue">
+        <img src="zara.jpg" alt="cedar hue" loading="lazy">
         <div class="product-info-overlay">
           <h4>Timeless Oak</h4>
           <p>Classic cedar-toned leather that ages beautifully over time.</p>
@@ -225,7 +235,6 @@
         data-materials="Nubuck Leather, Recycled Rubber Outsole"
         data-care="Use a nubuck protector spray before first wear.">View Details</button>
     </div>
-    <!-- ... remaining cards updated with same wrapper pattern ... -->
   </div>
 
   <!-- No Results Message -->
@@ -238,22 +247,28 @@
 </section>
 
 <!-- WhatsApp Floating Button -->
-<a href="https://wa.me/2349130216263" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+<a href="https://wa.me/2349130216263" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
   <i class="fab fa-whatsapp"></i>
 </a>
 
-  <!-- FOOTER SECTION -->
+<!-- FOOTER SECTION -->
 <footer>
   <div class="footer-content">
     <div class="footer-column">
-      <h3>Masib Collection</h3>
+      <div class="footer-brand">
+        <img src="logo2.jpg" alt="Luxury Footwear" class="footer-logo">
+        <div>
+          <h3>Luxury Footwear</h3>
+          <span class="footer-tagline">Artisanal Atelier &bull; Kano, Nigeria</span>
+        </div>
+      </div>
       <p>Handcrafted luxury footwear that combines timeless elegance with uncompromising comfort and quality.</p>
     </div>
 
     <div class="footer-column">
       <h3>Shop</h3>
       <ul>
-        <li><a href="products.html">Masib Luxe Slides</a></li>
+        <li><a href="products.html">Luxe Artisanal Slides</a></li>
         <li><a href="products.html">GG Heritage Slippers</a></li>
         <li><a href="products.html">Royal Strides</a></li>
         <li><a href="products.html">GreenGold Comfort</a></li>
@@ -265,7 +280,7 @@
       <ul>
         <li><a href="contact.html">Contact Us</a></li>
         <li><a href="about.html">Our Story</a></li>
-        <li><a href="contact.html">Shipping & Returns</a></li>
+        <li><a href="contact.html">Shipping &amp; Returns</a></li>
         <li><a href="contact.html">Size Guide</a></li>
       </ul>
     </div>
@@ -273,16 +288,18 @@
     <div class="footer-column">
       <h3>Connect</h3>
       <div class="social-media">
-        <a href="https://tiktok.com/@your-username" class="social-box" target="_blank"><i class="fab fa-tiktok"></i></a>
-        <a href="https://instagram.com/your-username" class="social-box" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://wa.me/2349130216263" class="social-box" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@your-username" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/your-username/" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/2349130216263" class="social-box" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2025 Masib Collection. All rights reserved. Handcrafted with passion in Nigeria.</p>
+    <p>&copy; 2026 Luxury Footwear. All rights reserved. Handcrafted with passion in Nigeria.</p>
   </div>
 </footer>
+
+<div id="modal-root"></div>
 
 <!-- Scroll to Top Button -->
 <button class="scroll-to-top" aria-label="Scroll to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
